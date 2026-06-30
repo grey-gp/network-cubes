@@ -1,0 +1,7 @@
+.vscode
+.cache
+build
+vendored
+include/glm
+shaders/*.spv
+.DS_Store
